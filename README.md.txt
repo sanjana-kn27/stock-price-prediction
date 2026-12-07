@@ -2,7 +2,7 @@
 
 Next-day stock price forecasting using time-series machine learning, with an interactive Streamlit app.
 
-**Live demo:** 
+**Live demo:** <https://stock-price-prediction-sanjana.streamlit.app>
 ## Overview
 This project tests whether machine learning can predict the next-day closing price of Reliance Industries (NSE). The focus is on a correct evaluation workflow: chronological splits, no data leakage, and comparison against a naive baseline.
 
